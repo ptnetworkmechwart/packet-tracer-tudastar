@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cisco Packet Tracer — Évfolyam Tananyagok & Parancsok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#13/acl-std-ext" class="brand">
+        <span class="brand-code">IOS / PT</span>
+        <span class="brand-title">Packet Tracer Segédlet</span>
+      </a>
+
+      <div class="grade-selector" id="grade-selector" role="tablist" aria-label="Évfolyamok"></div>
+
+      <div class="topbar-actions">
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Parancs keresése..."
+          aria-label="Parancs keresése"
+        />
+        <button class="ctrl-btn" id="paste-mode-toggle" title="Csak a nyers parancsok megjelenítése prompt nélkül">
+          Tiszta CLI
+        </button>
+        <button class="ctrl-btn" id="theme-toggle" aria-label="Színséma váltása">
+          Sötét mód
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell" id="app-shell"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="topics-data.js"></script>
+  <script src="simulators.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
